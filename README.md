@@ -1,4 +1,9 @@
 # CodexMultiAuth (`cma`)
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/codexmultiauth/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/codexmultiauth/actions/workflows/ci.yml)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+![Go](https://img.shields.io/badge/Go-00ADD8)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Switch Codex accounts quickly when limits hit.
 
